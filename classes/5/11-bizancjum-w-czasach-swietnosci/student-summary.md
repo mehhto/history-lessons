@@ -1,0 +1,9 @@
+# Bizancjum w czasach świetności — po lekcji
+
+- **330 r.** – Konstantyn Wielki ustanowił nową stolicę na Wschodzie. **395 r.** – rządy na Zachodzie i Wschodzie objęli dwaj synowie Teodozjusza I. Po **476 r.** cesarstwo na Wschodzie trwało. Nazywamy je Bizancjum.
+- Konstantynopol leżał nad **Bosforem**. Tędy wiodła droga morska między Morzem Czarnym a Śródziemnym.
+- **Justynian I (527–565)** odzyskał część ziem dawnego Rzymu i polecił uporządkować prawo rzymskie. Prawnicy z Trybonianem na czele opracowali **Kodeks** (przepisy cesarzy), **Digesta** (wybór pism prawników) i **Instytucje** (podręcznik prawa). **Nowele** to późniejsze ustawy cesarza. Z kodyfikacji korzystali później prawnicy w Europie.
+- **Hagia Sophia** (532–537) to przykład zastosowania matematyki w budownictwie. Łuki i filary przenoszą ciężar głównej kopuły, a pas okien wpuszcza światło. **Prokopiusz z Cezarei** opisał wojny i budowle z tej epoki. Mozaika to technika układania obrazu; ikona to święty obraz.
+- **1054 r.** – umowna data rozłamu chrześcijańskiego Wschodu (greka, patriarchowie) i Zachodu (łacina, papież). **29 maja 1453 r.** – Turcy osmańscy pod wodzą Mehmeda II zdobyli Konstantynopol. Bizancjum wcześniej utraciło większość ziem. Osmanowie chcieli kontrolować Bosfor i mieli przewagę w wojsku, flocie i artylerii.
+- **Skutki 1453 r.:** upadek Bizancjum, nowa stolica Osmanów i wzmocnienie ich kontroli nad Bosforem. Hagię Sophię zamieniono w meczet. Od **1935 r.** było tam muzeum, a od **2020 r.** znów działa meczet.
+- **Nazwy miasta:** greckie **Byzantion** (łac. *Byzantium*), potem **Konstantynopol** (nazywany też Nowym Rzymem). W czasach osmańskich obok formy **Kostantiniyye** używano **İstanbul**. W 1930 r. turecka poczta przyjęła tę drugą nazwę oficjalnie. Po polsku: **Stambuł**. Stolicą Turcji od 1923 r. jest **Ankara**.
