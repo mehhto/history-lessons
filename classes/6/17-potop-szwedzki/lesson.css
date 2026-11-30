@@ -1,0 +1,97 @@
+@font-face{font-family:Potop Title;src:url('../../../template/presentation/fonts/collection/alegreya-700.ttf');font-weight:700}
+@font-face{font-family:Potop Text;src:url('../../../template/presentation/fonts/collection/atkinson-hyperlegible-400.ttf');font-weight:400}
+@font-face{font-family:Potop Text;src:url('../../../template/presentation/fonts/collection/atkinson-hyperlegible-700.ttf');font-weight:700}
+.reveal{--font-heading:'Potop Title',Georgia,serif;--font-body:'Potop Text',sans-serif;font-family:var(--font-body)}
+html[data-style="atlas"] .reveal{--font-heading:'Potop Title',Georgia,serif}
+.reveal .slides section[data-slide-canvas]>.slide-content{display:flex;flex-direction:column;justify-content:center;gap:26px;text-align:left;padding:42px 60px}
+.reveal .slide-content :is(h1,h2,h3,p,figure,blockquote){margin:0}
+.reveal .slide-content h2{font-size:54px;line-height:1.03}
+.reveal .slide-content h3{font-size:33px;line-height:1.08}
+.reveal .slide-content :is(p,li){font-size:30px;line-height:1.27}
+.reveal .slide-content .kicker{font-size:22px;font-weight:700;letter-spacing:.06em;color:var(--color-accent)}
+.reveal .nowrap{white-space:nowrap}
+.reveal .slide-content .source-figure{display:grid;justify-items:stretch;gap:0;min-width:0}
+.reveal .slide-content .source-figure img{display:block;width:100%;max-width:100%;margin:0;object-fit:contain;box-shadow:none}
+.reveal .slide-content .source-figure figcaption{font-size:21px;line-height:1.15;text-align:left;background:var(--color-surface);color:var(--color-text);padding:10px 15px}
+.reveal .slides #otwarcie>.slide-content{background:var(--color-signal);color:var(--color-text);padding:30px 60px}
+.reveal .front{display:grid;gap:18px}
+.reveal .front header{display:grid;grid-template-columns:1.15fr 1fr;column-gap:38px;align-items:center}
+.reveal .front .kicker{grid-column:1/-1;color:var(--color-heading)}
+.reveal #otwarcie h1{color:var(--color-heading);background:none;padding:0;font-size:82px;line-height:1.03}
+.reveal .front header>p:last-child{border-left:4px solid var(--color-heading);padding-left:22px;font-size:29px}
+.reveal #otwarcie .source-figure img{height:410px;background:var(--color-surface)}
+.reveal .ledger{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.reveal .ledger>div,.reveal .terms>div{padding:19px 23px 24px;border-top:5px solid var(--color-evidence);background:var(--color-surface)}
+.reveal .ledger h3,.reveal .terms h3{margin-bottom:14px}
+.reveal .ledger p{font-size:28px}
+.reveal .slides #postawy>.slide-content{background:var(--color-signal)}
+.reveal #postawy .ledger{grid-template-columns:1fr;gap:10px}
+.reveal #postawy .ledger>div{display:grid;grid-template-columns:255px 1fr;gap:18px;align-items:center;padding:14px 22px;border-top:0;border-left:5px solid var(--color-evidence)}
+.reveal #postawy .ledger h3{margin:0}
+.reveal .slides #mapa>.slide-content{padding:16px 48px;border:0}
+html[data-style="atlas"] .reveal #mapa .map-focus-grid{display:grid;grid-template-columns:690px 1fr;gap:28px;align-items:center}
+.reveal #mapa .source-figure img{width:100%;height:680px}
+.reveal #mapa .analysis-panel{padding:22px;display:grid;gap:22px}
+.reveal #mapa .map-key{font-size:25px;border-top:1px solid var(--color-evidence);padding-top:14px}
+.reveal .slides section[data-slide-canvas][data-layout="source-split"]>.slide-content{grid-template-rows:1fr}
+.reveal .exhibit{display:grid;grid-template-columns:1.08fr 1fr;gap:34px;align-items:center}
+.reveal .exhibit.reverse{grid-template-columns:.8fr 1.2fr}
+.reveal .exhibit>div,.reveal .peace,.reveal .treaty{display:grid;gap:19px}
+.reveal .exhibit .source-figure img{height:440px;background:var(--color-surface)}
+.reveal :is(#sluby,#skutki) .source-figure img{height:auto}
+.reveal #sluby .exhibit>div p,.reveal #skutki .exhibit>div p{font-size:28px}
+.reveal .notebook{background:var(--color-surface);padding:32px 42px;border-left:12px solid var(--color-evidence);display:grid;gap:15px}
+.reveal .notebook ul,.reveal .peace ul{display:grid;gap:16px;padding-left:30px;margin:0}
+.reveal :is(#notatka-1,#notatka-2)>.slide-content{background:var(--color-signal)}
+.reveal .slides section[data-slide-canvas][data-layout="plain"]>.slide-content{max-width:none;margin:0}
+.reveal .notebook li{font-size:33px}
+.reveal .source-question{max-width:980px;display:grid;gap:30px;padding:24px 36px;border-left:6px solid var(--color-evidence)}
+.reveal #pytanie-do-zrodla .source-question p:last-child,.reveal #bilet .source-question p:last-child{font-size:34px}
+.reveal .document{display:grid;align-content:center;gap:25px;background:var(--color-surface);padding:50px;border-top:4px solid var(--color-accent)}
+.reveal #zrodlo-lowicz blockquote{font:42px/1.35 var(--font-heading);font-style:normal;color:var(--color-text);width:auto;padding:0 0 0 28px;border-left:5px solid var(--color-accent);box-shadow:none;background:none}
+.reveal .document figcaption{font-size:22px;color:var(--color-text)}
+.reveal .bridge{background:var(--color-surface);border-inline-start:5px solid var(--color-accent);padding:16px 24px}
+.reveal #reakcja .bridge{font-size:28px}
+.reveal .terms,.reveal .claim-board{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.reveal .terms>div:last-child{border-color:var(--color-accent)}
+.reveal .peace .bridge{font-size:27px}
+.reveal .slides #oliwa>.slide-content{background:var(--color-heading);color:var(--color-surface)}
+.reveal #oliwa :is(h2,.kicker){color:var(--color-surface)}
+.reveal #oliwa .bridge{color:var(--color-text)}
+.reveal .claim-board>ol{display:grid;gap:24px;background:var(--color-signal);padding:24px 28px 24px 62px;margin:0;align-content:center}
+.reveal #zadanie .student-task{display:grid;grid-template-columns:1fr;gap:16px;align-content:center;background:var(--color-surface);color:var(--color-text);padding:28px;border-top:5px solid var(--color-evidence)}
+.reveal #zadanie .student-task strong{color:var(--color-heading)}
+.reveal .synthesis>div:nth-child(2){border-color:var(--color-accent)}
+.reveal .synthesis>div:last-child{background:var(--color-signal)}
+/* Reveal uses a side notes pane at wide viewports and a lower pane on compact screens. */
+.reveal.show-notes .slides{top:14px!important;margin-top:0!important;left:14px!important;transform-origin:top left;transform:scale(min(calc((75vw - 28px) / 1280px),calc((100vh - 28px) / 720px)))!important}
+@media(max-width:1024px){.reveal.show-notes .slides{transform:scale(min(calc((100vw - 28px) / 1280px),calc((60vh - 28px) / 720px)))!important}}
+
+.reveal :is(#cele,#synteza) .slide-content>ul{display:grid;gap:18px;margin:0;padding-left:30px}
+.reveal #notatka-rosja>.slide-content{background:var(--color-signal)}
+.reveal .war-axis{position:relative;display:grid;gap:8px;list-style:none;padding:0;margin:0}
+.reveal .war-axis::before{position:absolute;content:"";left:9px;top:16px;bottom:16px;width:3px;background:var(--color-accent)}
+.reveal .slides .war-axis li{display:grid;align-items:baseline;grid-template-columns:24px 100px 1fr;gap:12px;font-size:27px;line-height:1.16}
+.reveal .war-axis li::before{content:"";width:13px;height:13px;align-self:center;margin-left:4px;border-radius:50%;background:var(--color-accent);z-index:1}
+.reveal .war-axis strong{color:var(--color-heading)}
+.reveal :is(#rosja-poczatek,#andruszow) .peace li,.reveal #rosja-dalsza .peace li{font-size:28px}
+.reveal #cele .slide-content{background:var(--color-surface)}
+.reveal #jan-kazimierz>.slide-content{background:var(--color-signal)}
+.reveal #jan-kazimierz .royal-note{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);align-items:center;gap:28px}
+.reveal .royal-note>div{display:grid;gap:10px}
+.reveal .royal-note h3{margin-bottom:8px}
+.reveal .royal-note li{font-size:27px}
+.reveal .royal-note .source-figure img{height:418px;max-height:none}
+
+.reveal .loot-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.reveal .loot-gallery.loot-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.reveal .loot-gallery figure{display:grid;grid-template-rows:280px 1fr;min-width:0;background:var(--color-surface);border-bottom:4px solid var(--color-evidence)}
+.reveal .loot-gallery figure img,.reveal .loot-gift figure img{display:block;width:100%;height:100%;max-height:none;margin:0;object-fit:contain;box-shadow:none;background:#dedbd4}
+.reveal .loot-pair figure img,.reveal .loot-gift figure img{background:#fff}
+.reveal .loot-gallery figcaption,.reveal .loot-gift figcaption{display:grid;align-content:start;gap:8px;padding:14px 16px 16px;color:var(--color-text)}
+.reveal .loot-gallery h3{font-size:29px}
+.reveal .loot-gallery figcaption p,.reveal .loot-gift figcaption{font-size:23px;line-height:1.16}
+.reveal .loot-gift{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:34px}
+.reveal .loot-gift figure{display:grid;grid-template-rows:350px auto;min-width:0;background:var(--color-surface);border-bottom:4px solid var(--color-evidence)}
+.reveal .loot-gift>div{display:grid;gap:20px}
+.reveal .loot-gift p{font-size:28px;line-height:1.24}
