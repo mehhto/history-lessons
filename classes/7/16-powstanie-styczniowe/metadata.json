@@ -1,0 +1,29 @@
+{
+  "id": "16-powstanie-styczniowe",
+  "title": "Powstanie styczniowe",
+  "grade": 7,
+  "school_year": "2026/2027",
+  "curriculum_version": "stara-przejsciowa",
+  "duration_minutes": 45,
+  "kind": "lesson",
+  "lesson_type": "new-knowledge",
+  "presentation_mode": "slides",
+  "goalContract": {
+    "version": "1.0"
+  },
+  "presentationContract": {
+    "version": "1.0"
+  },
+  "status": "PUBLICZNA WERSJA — DO PRZEGLĄDU NAUCZYCIELA",
+  "curriculum_requirement": "XXI.1–4: przyczyny, charakter działań i przykład z ziemi olkuskiej, porównanie uwłaszczenia oraz formy represji popowstaniowych.",
+  "main_question": "Dlaczego wybuchło właśnie w styczniu i dlaczego nie udało się go wygrać?",
+  "source_reviewed": false,
+  "teacher_reviewed": false,
+  "offline_checked": false,
+  "pdf_exported": false,
+  "publication_approved": true,
+  "appearance": {
+    "style": "editorial",
+    "palette": "civic-debate"
+  }
+}
