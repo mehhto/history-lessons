@@ -1,0 +1,29 @@
+{
+  "id": "17-po-powstaniu-styczniowym",
+  "title": "Po powstaniu styczniowym",
+  "grade": 7,
+  "school_year": "2026/2027",
+  "curriculum_version": "stara-przejsciowa",
+  "duration_minutes": 45,
+  "kind": "lesson",
+  "lesson_type": "new-knowledge",
+  "presentation_mode": "slides",
+  "goalContract": {
+    "version": "1.0"
+  },
+  "presentationContract": {
+    "version": "1.0"
+  },
+  "status": "DO PRZEGLĄDU NAUCZYCIELA",
+  "curriculum_requirement": "XXI.4: formy represji popowstaniowych; XXIII.1–3: polityka zaborców, postawy społeczne i formowanie się nowoczesnej świadomości narodowej. Bez uprzedzania dalszej gospodarki i ruchów politycznych.",
+  "main_question": "Dlaczego po klęsce powstania Polacy działali inaczej w każdym zaborze?",
+  "source_reviewed": false,
+  "teacher_reviewed": false,
+  "offline_checked": false,
+  "pdf_exported": false,
+  "publication_authorized": true,
+  "appearance": {
+    "style": "atlas",
+    "palette": "land-sea"
+  }
+}

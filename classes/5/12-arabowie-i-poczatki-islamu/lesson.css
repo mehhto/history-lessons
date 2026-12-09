@@ -1,0 +1,88 @@
+/* Atlas / land-sea: morska zieleń na tablicy, ochra na osi czasu, pergamin tylko pod zabytkiem. */
+.reveal .slides section[data-slide-canvas][id] > .slide-content {
+  display:grid; grid-template-rows:none; align-content:center; gap:24px; max-width:none;
+  padding:43px 62px; margin:0; border:0;
+}
+.reveal .slides section[data-slide-canvas][id] :is(h1,h2,h3,p,figure,ol,ul,blockquote) {margin:0}
+.reveal .slides section[data-slide-canvas][id] :is(h1,h2,h3) {line-height:1.07; text-transform:none; letter-spacing:normal}
+.reveal .slides section[data-slide-canvas][id] h1 {font-size:64px}
+.reveal .slides section[data-slide-canvas][id] h2 {font-size:51px}
+.reveal .slides section[data-slide-canvas][id] h3 {font-size:32px}
+.reveal .slides section[data-slide-canvas][id] :is(p,li) {font-size:28px; line-height:1.36}
+.reveal .slides section[data-slide-canvas][id] .eyebrow {font-size:20px; font-weight:bold; letter-spacing:.075em; text-transform:uppercase}
+.reveal .slides section[data-slide-canvas][id] figcaption {position:static; padding:10px 12px; font-size:20px; line-height:1.3; color:var(--color-text); background:var(--color-surface); text-align:center}
+.reveal .slides section[data-slide-canvas][id] figure img {display:block; width:100%; max-width:none; height:auto; margin:0; object-fit:contain; border:0; border-radius:0; box-shadow:none}
+.reveal .slides #otwarcie[data-slide-canvas] {background:var(--color-heading); color:var(--color-surface)}
+.reveal .slides #otwarcie[data-slide-canvas] .slide-content {padding:0; align-content:stretch}
+.reveal .slides #otwarcie[data-slide-canvas] h1 {color:var(--color-surface); background:none; padding:0}
+.reveal .cover {display:grid; grid-template-columns:475px 1fr; min-height:0}
+.reveal .cover header {align-self:center; padding:0 40px 0 56px; display:grid; gap:24px}
+.reveal .cover .eyebrow {color:var(--color-signal)}
+.reveal .slides #otwarcie[data-slide-canvas] figure {display:grid; grid-template-rows:minmax(0,1fr) auto; align-self:stretch}
+.reveal .slides #otwarcie[data-slide-canvas] img {height:100%; object-fit:cover; object-position:50% 50%}
+.reveal .ruled {display:grid; gap:0; list-style:none; counter-reset:row}
+.reveal .ruled li {counter-increment:row; display:grid; grid-template-columns:58px 1fr; gap:12px; align-items:baseline; padding:20px 8px; border-bottom:2px solid color-mix(in srgb,var(--color-evidence) 40%,transparent)}
+.reveal .ruled li::before {content:counter(row, decimal-leading-zero); font-size:.72em; font-weight:700; color:var(--color-accent)}
+.reveal .pillars li {grid-template-columns:55px 252px 1fr; padding:14px 8px}
+.reveal .pillars li strong {color:var(--color-heading)}
+.reveal .lead {max-width:39em; padding:18px 22px; background:var(--color-surface); border-inline-start:5px solid var(--color-evidence)}
+.reveal .routes {display:grid; grid-template-columns:1fr 1fr; gap:42px; margin-top:14px}
+.reveal .routes article {display:grid; gap:12px; align-content:start; padding:22px 4px; border-top:4px solid var(--color-evidence)}
+.reveal .routes article + article {border-color:var(--color-accent)}
+.reveal .photo-text {display:grid; grid-template-columns:1.24fr 1fr; gap:28px; align-items:center}
+.reveal .chronology {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 16px}
+.reveal .conquest-text {display:grid; gap:18px}
+.reveal .slides #kalifat[data-slide-canvas] .photo-text {grid-template-columns:1fr 1.17fr}
+.reveal .slides #kalifat[data-slide-canvas] .conquest-text p {font-size:26px}
+.reveal .slides #hidzra[data-slide-canvas] > .slide-content {gap:16px}
+.reveal .chronology article {display:grid; align-content:start; gap:6px; padding:6px 12px; border-top:5px solid var(--color-accent)}
+.reveal .chronology article:nth-child(3) {border-color:var(--color-evidence); background:color-mix(in srgb,var(--color-evidence) 10%,var(--color-surface))}
+.reveal .slides #hidzra[data-slide-canvas] .chronology p {font-size:24px}
+.reveal .chronology .date {font-weight:bold; color:var(--color-heading)}
+.reveal .band {padding:16px 21px; background:color-mix(in srgb,var(--color-signal) 48%,var(--color-surface))}
+.reveal .slides :is(#zapis-1,#zapis-2,#zapis-3)[data-slide-canvas] {background:color-mix(in srgb,var(--color-evidence) 15%,var(--color-surface))}
+.reveal .notebook {background:var(--color-surface); border-inline-start:10px solid var(--color-evidence); padding:40px 50px; display:grid; gap:18px}
+.reveal .slides section[data-slide-canvas][id] .notebook li {font-size:35px; margin-bottom:15px}
+.reveal .notebook ul {padding-inline-start:1.25em}
+.reveal .notebook li::marker {color:var(--color-evidence)}
+.reveal .object {display:grid; grid-template-columns:1.1fr 1fr; gap:34px; align-items:center}
+.reveal .object > div {display:grid; gap:22px}
+.reveal .stone {grid-template-columns:514px 1fr; gap:40px}
+.reveal .folio figure {background:color-mix(in srgb,var(--color-signal) 35%,var(--color-surface)); padding:12px}
+.reveal .mosque, .reveal .mosque header {display:grid; gap:12px}
+.reveal .photo-pair {display:grid; grid-template-columns:1fr 1fr; gap:18px}
+.reveal .photo-pair figure {background:var(--color-surface)}
+.reveal .slides #meczet[data-slide-canvas] img {height:400px; background:var(--color-heading)}
+.reveal .slides #meczet[data-slide-canvas] figcaption {font-size:23px; text-align:left; padding:14px 18px}
+.reveal .instrument {grid-template-columns:435px 1fr; gap:48px}
+.reveal .slides #astrolabium[data-slide-canvas] img {width:auto; height:495px; max-width:100%; margin:auto}
+.reveal .transfer {padding-inline-start:1.3em; display:grid; gap:16px}
+.reveal .transfer li::marker {color:var(--color-accent); font-weight:bold}
+.reveal .slides :is(#arabia,#mapa)[data-slide-canvas] > .slide-content {padding:22px 26px; gap:0}
+.reveal .map-work {display:grid; grid-template-columns:810px 1fr; gap:22px; align-items:center}
+.reveal .slides #arabia[data-slide-canvas] .map-work {grid-template-columns:660px 1fr}
+.reveal .slides #arabia[data-slide-canvas] img {width:auto; height:625px; margin:auto}
+.reveal .slides #mapa[data-slide-canvas] img {width:auto; height:670px; margin:auto}
+.reveal .map-brief {display:grid; gap:18px; border-inline-start:5px solid var(--color-evidence); padding:22px 18px; background:var(--color-surface)}
+.reveal .slides :is(#arabia,#mapa)[data-slide-canvas] h2 {font-size:43px}
+.reveal .slides :is(#arabia,#mapa)[data-slide-canvas] .map-brief :is(p,li) {font-size:24px}
+.reveal .map-key {list-style:none; padding:0; display:grid; gap:7px}
+.reveal .map-key li {display:flex; align-items:center; gap:10px}
+.reveal .map-key li::before {content:""; width:24px; height:20px; border:1px solid #69503c; background:#cf9e67}
+.reveal .map-key li:nth-child(2)::before {background:#d7bf79}
+.reveal .map-key li:nth-child(3)::before {background:#d0a397}
+.reveal .slides #zadanie[data-slide-canvas] {background:color-mix(in srgb,var(--color-signal) 42%,var(--color-surface))}
+.reveal .slides #zadanie[data-slide-canvas] .student-task {display:grid; grid-template-columns:minmax(0,1fr); gap:20px; padding:32px 38px; border:0; border-inline-start:8px solid var(--color-accent); background:var(--color-surface); color:var(--color-text)}
+.reveal .slides #zadanie[data-slide-canvas] [data-task-role="prompt"] {grid-row:auto}
+.reveal .slides #zadanie[data-slide-canvas] blockquote {width:auto; display:grid; gap:12px; padding:20px 24px; color:var(--color-heading); background:var(--color-canvas); box-shadow:none; border:0}
+.reveal .slides #zadanie[data-slide-canvas] blockquote p {font:400 28px/1.35 var(--font-heading)}
+.reveal .slides #zadanie[data-slide-canvas] .source-label {font-size:21px}
+.reveal .exit {display:grid; gap:22px; border-inline-start:8px solid var(--color-accent); padding:19px 34px}
+.reveal .slides #podsumowanie[data-slide-canvas] {color:var(--color-surface); background:var(--color-heading); --color-text:var(--color-surface)}
+.reveal .slides #podsumowanie[data-slide-canvas] h2 {color:var(--color-surface)}
+.reveal .slides #podsumowanie[data-slide-canvas] .eyebrow {color:var(--color-signal)}
+.reveal .slides #podsumowanie[data-slide-canvas] .takeaways {display:grid; grid-template-columns:1fr; gap:16px; padding-left:1.3em; list-style:disc}
+.reveal .slides #podsumowanie[data-slide-canvas] .takeaways li {padding:0; background:none; border:0; box-shadow:none; color:var(--color-surface)}
+.reveal .slides #podsumowanie[data-slide-canvas] .takeaways li::before {content:none}
+.reveal .slides #podsumowanie[data-slide-canvas] .takeaways li::marker {color:var(--color-signal)}
+.reveal.show-notes .slides {top:0!important; margin-top:0; transform-origin:top center; transform:translateX(-50%) scale(min(calc((75vw - 28px) / 1280px),calc((70vh - 16px) / 720px)))!important}

@@ -1,0 +1,35 @@
+{
+  "id": "12-arabowie-i-poczatki-islamu",
+  "title": "Arabowie i początki islamu",
+  "grade": 5,
+  "school_year": "2026/2027",
+  "curriculum_version": "stara-przejsciowa",
+  "duration_minutes": 45,
+  "kind": "lesson",
+  "lesson_type": "new-knowledge",
+  "presentation_mode": "slides",
+  "goalContract": {
+    "version": "1.0"
+  },
+  "presentationContract": {
+    "version": "1.0"
+  },
+  "slide_count": 18,
+  "status": "DO AKCEPTACJI NAUCZYCIELA",
+  "curriculum_requirement": "Dz.U. 2024 poz. 996, II.1: umiejscawia w czasie i przestrzeni narodziny islamu i wyjaśnia wpływ cywilizacji muzułmańskiej na Europę;",
+  "main_question": "Jak z Mekki zaczęła się historia religii, która rozprzestrzeniła się na trzy kontynenty?",
+  "source_reviewed": true,
+  "teacher_reviewed": false,
+  "offline_checked": true,
+  "pdf_exported": false,
+  "publication_approved": false,
+  "materials": {
+    "worksheet": false,
+    "reason": "Indywidualne odpowiedzi ustne i krótkie zapisy w zeszycie; bez druku."
+  },
+  "appearance": {
+    "style": "atlas",
+    "palette": "land-sea"
+  },
+  "publication_authorized": true
+}

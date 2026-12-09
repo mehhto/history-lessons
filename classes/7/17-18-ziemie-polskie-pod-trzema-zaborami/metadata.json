@@ -1,0 +1,29 @@
+{
+  "id": "17-18-ziemie-polskie-pod-trzema-zaborami",
+  "title": "Ziemie polskie pod trzema zaborami",
+  "grade": 7,
+  "school_year": "2026/2027",
+  "curriculum_version": "stara-przejsciowa",
+  "duration_minutes": 45,
+  "kind": "lesson",
+  "lesson_type": "new-knowledge",
+  "presentation_mode": "slides",
+  "goalContract": {
+    "version": "1.0"
+  },
+  "presentationContract": {
+    "version": "1.0"
+  },
+  "status": "DO PRZEGLĄDU NAUCZYCIELA",
+  "curriculum_requirement": "XXI.3–4, XXIII.1–3 i XIX.2: uwłaszczenie, represje popowstaniowe, polityka i postawy mieszkańców, świadomość narodowa, obszary i skutki uprzemysłowienia.",
+  "main_question": "Jak podział między trzy państwa wpływał na szkołę, pracę i życie mieszkańców ziem polskich?",
+  "source_reviewed": false,
+  "teacher_reviewed": false,
+  "offline_checked": false,
+  "pdf_exported": false,
+  "publication_authorized": true,
+  "appearance": {
+    "style": "reportage",
+    "palette": "civic-paired"
+  }
+}

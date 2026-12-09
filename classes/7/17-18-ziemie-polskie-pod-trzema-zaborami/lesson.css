@@ -1,0 +1,82 @@
+@font-face{font-family:Plex;src:url('../../../template/presentation/fonts/collection/ibm-plex-sans-400.ttf');font-weight:400;font-display:swap}
+@font-face{font-family:Plex;src:url('../../../template/presentation/fonts/collection/ibm-plex-sans-700.ttf');font-weight:700;font-display:swap}
+@font-face{font-family:Bitter;src:url('../../../template/presentation/fonts/collection/bitter-700.ttf');font-weight:700;font-display:swap}
+html[data-style="reportage"] .reveal{--font-body:Plex,sans-serif;--font-heading:Bitter,serif;font-size:30px}
+.reveal .slides section[data-slide-canvas]{--dzielnica:#315b71}
+.reveal .slides section.ros[data-slide-canvas]{--dzielnica:#33664e}
+.reveal .slides section.niem[data-slide-canvas]{--dzielnica:#27597d}
+.reveal .slides section.aust[data-slide-canvas]{--dzielnica:#88462d}
+.reveal .slides section[data-slide-canvas] .slide-content{display:grid;grid-template-rows:none;align-content:center;justify-items:stretch;gap:0;max-width:none;padding:44px 68px;color:var(--color-text);text-align:left}
+.reveal .slides section[data-slide-canvas] :is(h1,h2){font-weight:700;line-height:1.13;letter-spacing:-.02em;margin:0 0 24px;text-transform:none;text-align:left;background:none;padding:0;box-shadow:none;color:inherit}
+.reveal .slides section[data-slide-canvas] h2{font-size:51px}
+.reveal :is(p,li,dd){line-height:1.27}
+.reveal p,.reveal figure{margin:0}
+.reveal .nadtytul{font-size:19px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--dzielnica);margin:0 0 17px}
+.reveal .znacznik{border-bottom:4px solid var(--dzielnica);padding-bottom:11px}
+.reveal .definicja{margin:0 0 15px;max-width:1070px}
+.reveal .akcent{margin-top:19px;padding:12px 0 0;border-top:3px solid var(--dzielnica);font-size:26px;font-weight:700}
+.reveal .slides section[data-slide-canvas] .lista{display:block;list-style:disc;margin:0;padding:0 0 0 37px;font-size:34px}
+.reveal .lista li{margin:15px 0;padding-left:9px}
+.reveal .lista li::marker{color:var(--dzielnica)}
+.reveal .slides section[data-slide-canvas] .koniec{font-size:30px}
+.reveal .slides section.zapis-slajd[data-slide-canvas]{background:color-mix(in srgb,var(--dzielnica) 11%,white)}
+.reveal .slides section.zapis-slajd[data-slide-canvas] .slide-content{padding-inline:114px;border:none}
+.reveal .slides section.zapis-slajd[data-slide-canvas] h2{font-size:66px;color:var(--dzielnica)}
+.reveal .slides section[data-slide-canvas] :is(.wiersze,.os,.miasta){display:block;width:100%;margin:0}
+.reveal .slides section[data-slide-canvas] .wiersze>div{display:grid;grid-template-columns:260px 1fr;gap:24px;padding:16px 0;border-top:1px solid #aebdc3}
+.reveal .slides section[data-slide-canvas] .zwarte>div{padding-block:11px;font-size:27px}
+.reveal :is(.wiersze,.os,.miasta) dt{font-weight:700;color:var(--dzielnica)}
+.reveal :is(.wiersze,.os,.miasta) dd{margin:0}
+.reveal .slides section[data-slide-canvas] .os{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;border-top:3px solid var(--dzielnica);margin-top:16px}
+.reveal .os dt{font-family:var(--font-heading);font-size:51px;margin:9px 0 5px}
+.reveal .os dd{font-size:27px}
+.reveal .podzial{display:grid;grid-template-columns:1.05fr 1fr;gap:35px;align-items:center;margin-top:8px}
+.reveal .miasta>div{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;padding:9px 0;border-top:1px solid #aebdc3;font-size:25px}
+.reveal .licznik{color:#fff;background:#244737;padding:23px 24px}
+.reveal .licznik strong{display:block;font:700 45px/1.26 var(--font-heading);white-space:nowrap;margin:5px 0}
+.reveal .licznik p{font-size:22px}
+.reveal .slides section[data-slide-canvas] figure{position:relative;display:block;margin:0;width:100%;text-align:left;background:none;border:0;box-shadow:none}
+.reveal .slides section[data-slide-canvas] figure img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;object-position:center;margin:0;border:0;box-shadow:none}
+.reveal .slides section[data-slide-canvas] figcaption{font-size:19px;font-weight:700;line-height:1.3;margin:0;padding:9px 0 0;background:none;color:inherit}
+.reveal .slides #otwarcie[data-slide-canvas]{background:#244737}
+.reveal .slides #otwarcie[data-slide-canvas] .slide-content{color:#fff;border:0;padding:55px 62px}
+.reveal .okladka{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:45px}
+.reveal .slides #otwarcie[data-slide-canvas] h1{font-size:67px}
+.reveal .okladka .nadtytul,.reveal .epoka{color:#cce8da}
+.reveal .okladka .epoka{font-size:21px;margin-top:25px}
+.reveal .wstep{font-size:31px;border-top:3px solid #8cc8ac;padding-top:20px}
+.reveal .slides #mapa[data-slide-canvas] .slide-content{padding:22px 40px 22px 24px;border:0}
+.reveal .mapa-uklad{display:grid;grid-template-columns:minmax(0,746px) 1fr;gap:34px;align-items:center}
+.reveal .slides #mapa[data-slide-canvas] img{height:668px;max-height:none}
+.reveal .slides #mapa[data-slide-canvas] h2{font-size:45px}
+.reveal .legenda{display:block;list-style:none;padding:0;margin:0;font-size:25px}
+.reveal .legenda li{margin:13px 0}
+.reveal .legenda span{display:inline-block;width:19px;height:19px;background:var(--proba);border:1px solid currentColor;margin-right:8px}
+.reveal .dwa-zdjecia{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.reveal .slides #niem-odpowiedz[data-slide-canvas] figure img{height:294px;background:#dfe9eb}
+.reveal .dwa-zdjecia p{font-size:24px;margin-top:14px}
+.reveal .rozklad{display:grid;grid-template-columns:1.15fr 1fr;gap:30px;align-items:center}
+.reveal .rozklad p{font-size:26px;margin:0 0 17px}
+.reveal .rozklad p:last-child{margin:0}
+.reveal .slides #bilet[data-slide-canvas] .student-task{display:block;color:var(--color-text);background:#e8f0f3;border:0;border-left:7px solid #315b71;border-radius:0;box-shadow:none;text-align:left;padding:26px 34px}
+.reveal .slides #bilet[data-slide-canvas] ol{display:block;list-style:decimal;margin:0;padding-left:33px}
+.reveal #bilet li+li{margin-top:19px}
+@media screen{.reveal.show-notes .slides{top:14px!important;left:50%!important;margin-top:0!important;transform-origin:top center;transform:translateX(-50%) scale(min(calc((75vw - 28px)/1280px),calc((100vh - 28px)/720px)))!important}}
+@media screen and (max-width:1199px){.reveal.show-notes .slides{transform:translateX(-50%) scale(min(calc((100vw - 28px)/1280px),calc((60vh - 28px)/720px)))!important}}
+
+.reveal .slides #ros-przemysl[data-slide-canvas] .slide-content{padding-block:26px}
+.reveal .slides #ros-przemysl[data-slide-canvas] .podzial{grid-template-columns:1.04fr 1fr}
+.reveal .slides #ros-przemysl[data-slide-canvas] img{height:330px;object-position:center}
+.reveal .slides #ros-przemysl[data-slide-canvas] figcaption{text-align:center}
+.reveal .slides #ros-przemysl[data-slide-canvas] h2{margin-bottom:14px}
+.reveal .slides #ros-przemysl[data-slide-canvas] .licznik strong{color:#fff}
+.reveal .slides #ros-spoleczenstwo[data-slide-canvas] .rozklad{grid-template-columns:1.32fr 1fr}
+.reveal .slides #niem-kolej[data-slide-canvas] .slide-content{padding:22px 40px 22px 24px;border:0}
+.reveal .slides #niem-kolej[data-slide-canvas] .mapa-uklad{grid-template-columns:minmax(0,746px) minmax(0,1fr);gap:22px}
+.reveal .slides #niem-kolej[data-slide-canvas] img{height:668px;max-height:none}
+.reveal .slides #niem-kolej[data-slide-canvas] h2{font-size:42px}
+.reveal .mapa-klucz{font-size:23px}
+.reveal table.kolej-dane{width:100%;margin:20px 0 0;font-size:23px;color:inherit}
+.reveal .kolej-dane caption{text-align:left;padding-bottom:8px;color:var(--dzielnica)}
+.reveal .kolej-dane td{text-align:right;font-size:29px;font-weight:700;color:var(--dzielnica)}
+.reveal .slides #niem-kolej .akcent{font-size:23px}

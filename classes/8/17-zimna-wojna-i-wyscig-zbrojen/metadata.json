@@ -1,0 +1,32 @@
+{
+  "id": "17-zimna-wojna-i-wyscig-zbrojen",
+  "title": "Zimna wojna i wyścig zbrojeń",
+  "grade": 8,
+  "school_year": "2026/2027",
+  "curriculum_version": "stara-przejsciowa",
+  "duration_minutes": 45,
+  "kind": "lesson",
+  "lesson_type": "new-knowledge",
+  "presentation_mode": "slides",
+  "goalContract": {
+    "version": "1.0"
+  },
+  "status": "DO PRZEGLĄDU NAUCZYCIELA",
+  "curriculum_requirement": "XXXV.6 — „charakteryzuje konflikty doby zimnej wojny, na dwóch wybranych przykładach”. Kuba i Wietnam jako przykłady pogłębiające; wyścig kosmiczny i odprężenie jako kontekst podręcznikowy.",
+  "main_question": "Jak rywalizacja USA i ZSRS prowadziła do kryzysów i dlaczego porozumienia nie kończyły zimnej wojny?",
+  "source_reviewed": true,
+  "teacher_reviewed": true,
+  "teacher_accepted": false,
+  "publication_approved": false,
+  "offline_checked": false,
+  "pdf_exported": false,
+  "appearance": {
+    "style": "reportage",
+    "palette": "vivid-dark2"
+  },
+  "presentationContract": {
+    "version": "1.0"
+  },
+  "slide_count": 24,
+  "publication_authorized": true
+}

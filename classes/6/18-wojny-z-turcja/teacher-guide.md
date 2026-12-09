@@ -1,0 +1,18 @@
+# Przewodnik nauczyciela — Wojny z Turcją
+
+**45 min = 41 min pracy + 4 min bufora.** [Scenariusz](lesson.md) · [Klucz](assessment.md) · [Powtórka](student-summary.md) · [Źródła](sources.md).
+
+- **Imperium i pogranicze:** zacznij od różowej plamy w Azji Mniejszej ok. 1300 r. Pokaż Europę (Bałkany), Azję i Afrykę (Egipt) oraz zależny Chanat Krymski. Na kadrze wskaż Mołdawię, Dniestr, Cecorę i Chocim. Kliknięcie odsłania pełną mapę ZPE z legendą. Mapa łączy kilka okresów: nie śledź strzałek innych wojen i nie dopowiadaj niepotwierdzonych tras. Hetman to wysoki dowódca wojska.
+- **1620–1621:** spór o Mołdawię i obustronne wyprawy zaostrzyły konflikt. W 1620 r. Żółkiewski wkroczył do Mołdawii, klęska nastąpiła w odwrocie. W 1621 r. Chodkiewicz i Kozacy Sahajdacznego odparli najazd. Po śmierci Chodkiewicza obrona trwała. Uzgodniona oś klasy: **1621 — Chocim (Turcja), zdobycie Rygi (Szwecja)**; Kozacy pod Chocimiem to sojusznicy. Nie dodawaj chronologii innych wojen.
+- **Przejście do drugiej fazy:** Jan Kazimierz abdykował w 1668 r. → Michał Korybut Wiśniowiecki (1669–1673) → Jan III Sobieski (1674–1696). **Elekcja 1674, koronacja 1676** — nie powielaj błędu osi GWO s. 116. Król Michał przed zdobyciem Kamieńca szukał pomocy (odnowił układ z elektorem brandenburskim w marcu 1672 r.); spory w sejmie utrudniły przygotowanie obrony. Mapa pokazuje granicę po Andruszowie (1667), nie zdobycze z 1672 r.
+- **Warunki a ich wykonanie:** w **Buczaczu (1672)** Podole miało przypaść bezpośrednio Osmanom, część prawobrzeżnej Ukrainy — Kozakom Doroszenki pod zwierzchnictwem sułtana; zażądano corocznego haraczu, nie przedstawiaj go jako zapłaconej daniny. **Chocim (1673)** wygrano pod dowództwem hetmana, nie króla. **Żurawno (1676)** to odrębne od koronacji wydarzenie: rozejm zniósł żądanie haraczu, ale Kamieniec pozostał pod władzą sułtana. **Karłowice (1699)** oznaczały zwrot Podola i ziem utraconych na rzecz Osmanów, nie tych utraconych na rzecz Rosji.
+
+## Wiedeń: wybierz jeden wariant (2 min)
+Po objaśnieniu sojuszu z Leopoldem I i oblężenia przez wielkiego wezyra Karę Mustafę, a **przed slajdem o bitwie i szarży**:
+
+- **Z Internetem:** użyj przycisku na slajdzie 15, [„Bitwa pod Wiedniem” — ZPE](https://zpe.gov.pl/a/animacja/Djp0dDzjj). Ręcznie ustaw **3:17**, zatrzymaj na **4:12** (55 s; link prowadzi do materiału w nowej karcie, nie ustawia czasu). Przed projekcją zapytaj: „Którędy szły oddziały Sobieskiego, a którędy siły cesarskie?”. W animacji: polskie przez Las Wiedeński, austriackie i niemieckie wzdłuż Dunaju. To dwa podejścia tej samej odsieczy. Ocena odcinka opiera się na próbkach klatek i polskich napisach; nie na odsłuchu ani ciągłym odtwarzaniu.
+- **Bez Internetu:** na lokalnym planie `wieden-mapa` wskaż Dunaj (1), wzgórza Lasu Wiedeńskiego (2) i Wiedeń (3). Poproś o wskazanie podejścia wzdłuż rzeki oraz podejścia przez zalesione wzgórza. Dopowiedz, które siły szły każdym podejściem. Na planie nie ma dorysowanych tras; służy do odczytu położenia. Pełny plan otwiera się kliknięciem.
+
+**Po mapie lub filmie:** 12 IX 1683 r. Jan III dowodził sprzymierzonymi. Wynik — odparto armię oblegającą Wiedeń; wojna trwała. Wizerunek — król zyskał rozgłos w Europie. Pokój i zwrot Podola nastąpiły dopiero w 1699 r. Rycina Heweliusza pokazuje pamięć o zwycięstwie, nie jego skutki terytorialne.
+
+**List i zapis:** datuj list do Marii Kazimiery na **13 IX 1683 w nocy** (metryka GWO s. 121), nie na dzień bitwy. Daj 2 min lektury, 2 min na dwie odpowiedzi z dowodami i 1 min omówienia. Trzy osobne pauzy „PAMIĘTAJ!”: 3 + 3 + 2 min. Nie dodawaj biletu ani drugiej pracy. Na końcu 2 min ustnie, bez przepisywania. Gdy zabraknie czasu, omiń szczegóły w notatkach, nie trzy pauzy, list ani końcową syntezę.

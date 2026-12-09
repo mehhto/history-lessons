@@ -1,0 +1,75 @@
+@font-face{font-family:Lesson Serif;src:url('../../../template/presentation/fonts/collection/bitter-700.ttf');font-weight:700}
+@font-face{font-family:Lesson Sans;src:url('../../../template/presentation/fonts/collection/source-sans-3-400.ttf');font-weight:400}
+@font-face{font-family:Lesson Sans;src:url('../../../template/presentation/fonts/collection/source-sans-3-700.ttf');font-weight:700}
+html[data-style] .reveal{--font-heading:'Lesson Serif',Georgia,serif;--font-body:'Lesson Sans',sans-serif;font-family:var(--font-body);--quiet:color-mix(in srgb,var(--color-evidence) 12%,white);--edge:var(--color-evidence)}
+.reveal .slides section[data-slide-canvas]>.slide-content{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:24px;max-width:none;margin:0;padding:45px 72px;text-align:left;color:var(--color-text)}
+.reveal .slides section[data-slide-canvas]>.slide-content :is(h1,h2,h3,p,figure,ul){margin:0}
+.reveal .slides section[data-slide-canvas]>.slide-content h2{font:700 53px/1.08 var(--font-heading);background:none;padding:0;color:inherit;text-align:left}
+.reveal .slide-content h3{font:700 30px/1.14 var(--font-heading);color:inherit}
+.reveal .slide-content :is(p,li){font:400 32px/1.23 var(--font-body);color:inherit}
+.reveal .slide-content ul{display:grid;grid-template-columns:1fr;gap:.46em;padding-left:1.1em;list-style:disc outside}
+.reveal .slide-content li{display:list-item}
+.reveal .slide-content li::marker{color:var(--edge)}
+.reveal .slide-content .tag{font-size:21px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+.reveal .slide-content figure{min-width:0}
+.reveal .slide-content figure img{display:block;width:100%;max-width:100%;margin:0;object-fit:contain;box-shadow:none;border:0}
+.reveal .slide-content figcaption{font-size:21px;line-height:1.15;padding:8px 0 0;color:inherit}
+.reveal .slides #otwarcie[data-slide-canvas]>.slide-content{background:#253831;color:#fffdf6}
+.reveal #otwarcie .front{display:grid;grid-template-columns:1fr .92fr;align-items:center;gap:52px}
+.reveal #otwarcie .front>div{display:grid;gap:22px}
+.reveal .slides #otwarcie h1{font:700 90px/.99 var(--font-heading);background:none;padding:0;color:inherit;text-align:left}
+.reveal #otwarcie .front img{height:545px}
+.reveal #otwarcie figcaption{text-align:center}
+.reveal .slides :is(#cele,#podsumowanie)[data-slide-canvas]>.slide-content{background:var(--quiet);padding-inline:108px}
+.reveal .columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:27px}
+.reveal .columns>article,.reveal .memo,.reveal .kings>li{background:var(--color-surface);border-top:5px solid var(--edge);padding:24px 30px;display:grid;gap:15px;align-content:start}
+.reveal .columns>article:first-child{border-color:var(--color-accent)}
+.reveal .columns p{font-size:30px}
+.reveal .slides #zadanie[data-slide-canvas]>.slide-content{padding:32px 47px;gap:20px}
+.reveal .letter-board{display:grid;grid-template-columns:2.55fr 1fr;gap:24px;align-items:start}
+.reveal .letter{background:var(--color-surface);border-inline-start:5px solid var(--edge);padding:17px 25px;display:grid;gap:7px}
+.reveal .letter p{font-size:25px}
+.reveal .letter .tag,.reveal .letter .gloss{font-size:20px}
+.reveal .letter blockquote{margin:0;padding:0;width:auto;background:none;box-shadow:none;border:0;font-style:normal;text-align:left;display:grid;gap:8px;color:inherit}
+.reveal .letter sup{vertical-align:super;font-size:.7em}
+.reveal .slides #zadanie .student-task{display:grid;grid-template-columns:1fr;gap:16px;color:#fffdf6;background:#253831;padding:24px}
+.reveal #zadanie .student-task :is(li,p:not(.tag)){font-size:28px}
+.reveal #zadanie ol{margin:0;padding-left:1em;display:grid;gap:.45em;list-style:decimal outside}
+.reveal .slides #wladcy .kings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px;width:100%;margin:0;padding:0;list-style:none}
+.reveal .kings span{color:inherit;font-weight:700;font-size:26px}
+.reveal .kings strong{font:700 33px/1.12 var(--font-heading)}
+.reveal .kings p{font-size:27px}
+.reveal .rows{display:grid;gap:10px}
+.reveal .rows>article{display:grid;grid-template-columns:175px 1fr;align-items:baseline;gap:20px;padding:14px 22px;border-inline-start:5px solid var(--edge);background:var(--color-surface)}
+.reveal .rows p{font-size:29px}
+.reveal .map-layout,.reveal .split{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:28px}
+.reveal .map-layout>div,.reveal .split>div{display:grid;gap:15px}
+.reveal .slides section[data-slide-canvas][data-layout="map-focus"]>.slide-content{padding:22px 40px}
+.reveal .map-layout figure{display:grid;justify-items:center;text-align:center}
+.reveal .map-layout p,.reveal .split p{font-size:27px}
+.reveal .slides section[data-slide-canvas] .map-layout h2,.reveal .slides section[data-slide-canvas] .split h2{font-size:45px}
+.reveal .slide-content .legend{border-top:2px solid var(--edge);padding-top:10px;font-size:21px;line-height:1.23}
+.reveal .slide-content .result{padding:15px 24px;background:var(--quiet);border-inline-start:5px solid var(--edge);font-size:30px}
+.reveal .slides [id^="notatka"][data-slide-canvas]>.slide-content{background:color-mix(in srgb,var(--color-signal) 60%,white);padding-inline:115px}
+.reveal .memo{padding:29px 37px;gap:19px;border-top:0;border-left:8px solid var(--edge)}
+
+.reveal .slide-content a.film{display:inline-block;background:#253831;color:#fffdf6;padding:10px 18px;border-radius:6px;text-decoration:underline;text-underline-offset:.15em;font:700 26px/1.2 var(--font-body)}
+.reveal .slide-content a.film:focus-visible{outline:3px solid #253831;outline-offset:4px}
+.reveal .slide-content p.film-timing{margin-top:8px;font-size:21px}
+.reveal.show-notes .slides{top:14px!important;margin-top:0!important;left:14px!important;transform-origin:top left;transform:scale(min(calc((75vw - 28px) / 1280px),calc((100vh - 28px) / 720px)))!important}
+@media(max-width:1024px){.reveal.show-notes .slides{transform:scale(min(calc((100vw - 28px) / 1280px),calc((60vh - 28px) / 720px)))!important}}
+
+/* Reset purpose/layout presets for the local one-wrapper compositions. */
+.reveal .slides section[data-slide-canvas][data-purpose]>.slide-content{display:flex;grid-template-rows:none;max-width:none;margin:0}
+
+.reveal .slides section[data-slide-canvas][data-layout="takeaways"]>.slide-content>ul{display:grid;grid-template-columns:1fr;list-style:disc outside;gap:18px}
+.reveal .slides section[data-slide-canvas][data-layout="takeaways"]>.slide-content>ul>li{padding:0;background:none;border:0;box-shadow:none}
+.reveal .slides section[data-slide-canvas][data-layout="map-focus"] .map-layout figure img{width:auto;height:auto;max-height:565px}
+.reveal .slides #imperium .map-layout{grid-template-columns:1.9fr 1fr}
+.reveal .slides #imperium .map-layout h2{font-size:41px}
+.reveal .slides #wieden-mapa .map-layout{grid-template-columns:1.05fr 1fr}
+.reveal .slides section[data-slide-canvas][data-layout="source-split"] .split figure img{height:auto;max-height:440px}
+.reveal .rows>article{grid-template-columns:205px 1fr}
+.reveal .rows>article h3{overflow-wrap:normal}
+.reveal .slides #pamiec[data-slide-canvas] .split figure img{max-height:510px}
+.reveal #cele li,.reveal #podsumowanie li{font-size:34px}

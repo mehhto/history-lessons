@@ -1,0 +1,19 @@
+# Przewodnik nauczyciela — Barok i sarmatyzm
+
+**45 min: 41 min pracy + 4 min bufora; klasa VI, samodzielnie.** [Minuty i cele](lesson.md) · [Klucz](assessment.md) · [Źródła i prawa](sources.md) · [Powtórka ucznia](student-summary.md).
+
+Przygotuj prezentację, projektor, zeszyty i długopisy. Karta powtarza zadanie z prezentacji — w podstawowym wariancie niczego nie rozdajesz. Jeśli chcesz zebrać bilety od razu, zapowiedz na początku zapis na osobnej kartce. W pozostałych momentach nie ma przepisywania poza dwiema pauzami „PAMIĘTAJ!”.
+
+- **0–6 min pracy · otwarcie, cele, epoka.** „Wiemy, że wojny zniszczyły wiele miejsc. To nie znaczy, że w tym samym wieku nie powstawały dzieła sztuki i pałace”. Pytanie do klasy: „Co chciano osiągnąć w kościele, a co w pałacu?”. Połącz ze znaną reformacją, ale nie sprowadzaj całej sztuki baroku do kontrreformacji.
+- **6–16 min · Bernini, Wilanów, Wolbrom.** Najpierw wskaż źródło światła i ruch szat w kaplicy. W Wilanowie poproś o odczytanie funkcji znajomej fasady, nie o zapamiętywanie detali z fotografii. Boczne skrzydła powstały później za Elżbiety Sieniawskiej. W Wolbromiu wskaż górę fasady dużego korpusu, nie trójkąt dachu przedsionka; późne woluty nie są datą całego obiektu. Nie myl świątyń NMP i św. Katarzyny. Pytanie: „Czy barokowa forma musi być wykuta w kamieniu?”.
+- **16–19 min · PAMIĘTAJ! 1.** Trzy minuty ciszy na przepisanie. Uczniowie nie dopisują wszystkich atrybucji ani dat.
+- **19–29 min · mit, strój, pogrzeb.** „Które prawo pamiętacie z wolnej elekcji? Kto go nie miał?”. Obrona złotej wolności mogła sprzyjać sprzeciwowi wobec zmian, ale nie była jedyną przyczyną kryzysu. Na portrecie Szczuki pokaż kolejno żupan, kontusz, pas i szablę. Karabela to przykład typu szabli; nie identyfikuj w ten sposób broni z obrazu. Wizerunek jest pośmiertny i wyobrażony, nie trumienny. Przy portrecie młodej kobiety z 1686 r.: „Co mówi nam kształt blachy? Po co wizerunek zwrócono do ludzi?”. Portret dostępny w Krakowie; nie przypisuj mu pochodzenia z Wolbromia ani Krakowa.
+- **29–32 min · PAMIĘTAJ! 2.** Druga trzyminutowa pauza. Po zapisie ustnie skontrastuj znaczenia: styl sztuki a kultura warstwy.
+- **32–37 min · dwa zdania.** „Najpierw pokaż w obrazie palcem, potem nazwij detal i napisz, co robi z odbiorem sceny. W drugim zdaniu napraw podpis”. Po 4 min poproś o dwa przykłady (1 min). Pomoc: „Widzę…, przez to…” oraz „Strój mówił o…, ale nie dowodził…”. Szybsi wyszukują drugi detal. Żadnej pracy w parach.
+- **37–39 min · bilet.** Jedno indywidualne zdanie o Wolbromiu, bez zaglądania do notatek; sprawdzenie według [klucza](assessment.md).
+- **39–41 min · ostatni slajd.** Czytamy punkty i odpowiadamy ustnie na pytanie główne, **nie przepisujemy**. Bufor 4 min rozkładaj w toku lekcji; przy opóźnieniu skróć dodatkowe komentarze, nie obie pauzy i koniec.
+
+## Slajd 4 — film albo obraz w tym samym dwuminutowym oknie
+
+- **Z filmem:** [„Sztuka wyrażania emocji” — fragment MP4, 46 s, bez dźwięku](assets/sztuka-wyrazania-emocji-27-73.mp4), z filmu Englishsquare.pl. Otwórz osobno; film nie jest osadzony w slajdzie. Jeśli korzystasz z [oryginału ZPE](https://zpe.gov.pl/a/multimedia/DCZ9KLQXR#DCZ9KLQXR_pl_main__F), ustaw ręcznie **00:27** i zatrzymaj na **01:13**; gdy odtwarzacz online nie działa, użyj pliku lokalnego. Współczesny montaż reprodukcji, bez mówiącej głowy. Przed seansem: „Obserwujcie, jak pokazano ruch i gdzie pada światło”. Po: „Gdzie patrzysz najpierw i co kieruje tam twój wzrok?”. Czas: 15 s przejście, 46 s klip, 59 s na odpowiedź i powrót do slajdu. Bez zapisu i bez obowiązku czytania napisów.
+- **Bez filmu:** powiększ zdjęcie kaplicy Berniniego, pozwól szukać środków przez 40 s, zadaj to samo pytanie i po dwóch odpowiedziach nazwij kontrast i ruch szat. Zamknięcie w 2 min; używasz wyłącznie lokalnego obrazu, bez dodatkowego slajdu.

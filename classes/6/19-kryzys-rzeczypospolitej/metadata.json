@@ -1,0 +1,31 @@
+{
+  "id": "19-kryzys-rzeczypospolitej",
+  "title": "Kryzys Rzeczypospolitej",
+  "grade": 6,
+  "school_year": "2026/2027",
+  "curriculum_version": "stara-przejsciowa",
+  "duration_minutes": 45,
+  "kind": "lesson",
+  "lesson_type": "new-knowledge",
+  "presentation_mode": "slides",
+  "goalContract": {
+    "version": "1.0"
+  },
+  "presentationContract": {
+    "version": "1.0"
+  },
+  "status": "DO PRZEGLĄDU NAUCZYCIELA",
+  "curriculum_requirement": "XI.4 (ocena następstw politycznych, społecznych i gospodarczych wojen w XVII w.).",
+  "main_question": "Dlaczego zakończenie wojen nie wystarczyło do odbudowy kraju?",
+  "source_reviewed": false,
+  "teacher_reviewed": false,
+  "teacher_accepted": false,
+  "worksheet_used": false,
+  "offline_checked": false,
+  "pdf_exported": false,
+  "appearance": {
+    "style": "editorial",
+    "palette": "civic-debate"
+  },
+  "publication_authorized": true
+}
